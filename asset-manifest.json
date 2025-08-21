@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Goa-Plots/static/css/main.f8651373.css",
+    "main.js": "/Goa-Plots/static/js/main.6ffc51bc.js",
+    "index.html": "/Goa-Plots/index.html",
+    "main.f8651373.css.map": "/Goa-Plots/static/css/main.f8651373.css.map",
+    "main.6ffc51bc.js.map": "/Goa-Plots/static/js/main.6ffc51bc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f8651373.css",
+    "static/js/main.6ffc51bc.js"
+  ]
+}
